@@ -1,6 +1,10 @@
 {
   "name": "decky-start-in-library",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hyprlande/decky_boot_into_library_plugin.git"
+  },
   "description": "Decky plugin that switches Steam Deck to Library shortly after startup.",
   "type": "module",
   "scripts": {
